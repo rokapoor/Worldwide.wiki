@@ -1,1 +1,1 @@
-![](https://www.buildingplymouth.co.uk/)Welcome to the Worldwide wiki!
+Welcome to the Worldwide wiki!
